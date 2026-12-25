@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yoctohornbillenlarge.github.io/varthos-heir-to-the-throne-stutter-fix/sitemap.xml
